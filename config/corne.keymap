@@ -137,8 +137,8 @@
 //               |     |     |     |     |     |     |     |
                         display-name = "Symbols";
                         bindings = <
-   &kp GRAVE    &kp EQUAL    &lns    &par    &kp SEMI              &trans    &trans    &trans    &trans    &trans
-   &kp SQT      &crl         &brkt   &undr  &trans                &trans    &trans    &trans    &trans    &trans
+   &kp GRAVE    &kp EQUAL    &lns    &par    &trans              &trans    &trans    &trans    &trans    &trans
+   &kp SQT      &crl         &brkt   &undr  &kp SEMI                &trans    &trans    &trans    &trans    &trans
    &trans       &trans       &trans  &trans  &trans                &trans    &trans    &trans    &trans    &trans 
                              &trans     &trans    &trans           &trans   &trans   &trans
                         >;
@@ -194,15 +194,15 @@
 
             gamedev {
 // -----------------------------------------------------------------------------------------
-// |  TAB  |  Q  |  W  |  E  |  R  |     |  ESC  |     |     |     |  F8  |
-// |  SHFT |  A  |  S  |  D  |  F  |     |     |     |     |     |     |
-// |  CTRL |  Z  |  X  |  C  |  V  |     |     |     |     |     |     |
+// |  TAB  |  Q  |  W  |  E  |  R  |     | ESC  |     |   up  |     | exit|
+// |  SHFT |  A  |  S  |  D  |  F  |     |      | lft |  dwn  |rght |     |
+// |  CTRL |  Z  |  X  |  C  |  V  |     |      |     |       |     |     |
 //             |     |     |     |     |     |     |     |
                     display-name = "GameDev";
                     bindings = <
 
-   &kp TAB      &kp Q    &kp W    &kp E    &kp R     &kp ESC &trans &trans &trans &kp F8
-   &kp LSHFT    &kp A    &kp S    &kp D    &kp F     &trans  &trans &trans &trans &trans
+   &kp TAB      &kp Q    &kp W    &kp E    &kp R     &kp ESC &trans &kp UP &trans &kp LG(DOT)
+   &kp LSHFT    &kp A    &kp S    &kp D    &kp F     &trans  &kp LEFT &kp DOWN &kp RIGHT &trans
    &kp LCTL     &kp Z    &kp X    &kp C    &kp V     &trans  &trans &trans &trans &trans
    &trans &trans &kp SPACE                                               &trans &to 0 &trans
                     >;
